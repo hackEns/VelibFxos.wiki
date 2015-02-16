@@ -19,25 +19,43 @@ Online tool : [https://github.com/douglascrockford/JSLint](https://github.com/do
 
 ## 1. CSS
 #### Whitespace
+
 * Use 4 spaces (2 defaults tabs).
 * No blank line, each line contains code.
-<pre>/* good */
+
+```
+/* good */
 html,
 body {
 ∙∙∙∙width: 100%;
 }
 .hello {
 ∙∙∙∙height: 100%;
-}</pre>
+}
+```
 
 ## 2. HTML
 #### Whitespace
+
 Use 4 spaces (2 defaults tabs).
 
 ## 3. JavaScript
+
 #### Whitespace
+
 * Use 4 spaces (2 defaults tabs).
-<pre>/* good */
+
+```
+/* good */
 function() {
 ∙∙∙∙var hello;
-}</pre>
+}
+```
+
+#### Black boxes
+
+We use [Black Box Driven Development](https://hacks.mozilla.org/2014/08/black-box-driven-development-in-javascript/).
+
+#### File names
+
+Code is splitted into many javascript files. Each Black Box is contained in a single file, whose name is Black Box' name and begins with a capital letter.
