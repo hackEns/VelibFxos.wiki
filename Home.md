@@ -2,7 +2,7 @@ Welcome to the VelibFxos wiki!
 
 Resources for users
 -------------------
-- There is no user guide yet.
+- [User guide](https://github.com/Phyks/VelibFxos/wiki/User-guide#welcome-to-the-user-guide) (*draft*).
 - Please, report any bug in the Github [issue tracker](https://github.com/Phyks/VelibFxos/issues).
 
 Resources for contributors 
